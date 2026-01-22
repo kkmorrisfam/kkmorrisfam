@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **kkmorrisfam/kkmorrisfam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -23,7 +21,7 @@ My experience includes full-stack development, RESTful APIs, authentication, and
 
 ---
 
-## 📂 Projects & Work
+## 📂 Project Highlights
 
 ### 🎧 Podcastic — Full-Stack Podcast Player
 
@@ -65,5 +63,7 @@ An interactive shopping cart with dynamic product rendering, quantity updates, d
 
 ## 📫 Let’s Connect
 
-- 💼 [LinkedIn: linkedin.com/in/kerri-j-morris](https://www.linkedin.com/in/kerri-j-morris)
-- 💻 [GitHub: github.com/kkmorrisfam](https://github.com/kkmorrisfam)
+- [LinkedIn: linkedin.com/in/kerri-j-morris](https://www.linkedin.com/in/kerri-j-morris)
+- [GitHub: github.com/kkmorrisfam](https://github.com/kkmorrisfam)
+
+### Feel free to explore my repositories and don't hesitate to reach out. Happy coding!
